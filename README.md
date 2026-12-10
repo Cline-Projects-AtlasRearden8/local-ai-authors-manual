@@ -20,6 +20,20 @@ git clone https://github.com/dylanasdale/local-ai-authors-manual.git
 
 # Begin reading the guides
 cd local-ai-authors-manual
+```
+
+### Local development
+
+Start a local HTTP server to view the HTML site:
+
+```bash
+python3 -m http.server 8000
+# Then visit http://localhost:8000 in your browser
+```
+
+Or use the included Makefile:
+
+```bash
 make serve
 ```
 
@@ -36,4 +50,4 @@ All content works entirely offline. No API keys. No internet required after mode
 
 - [docs/writing-assistance.md](docs/writing-assistance.md) - Using LLMs for writing help
 - [docs/kdp-metadata.md](docs/kdp-metadata.md) - KDP metadata generation
-- [site/index.html]() - Static HTML site (to be generated)
+- [site/index.html](site/index.html) - Static HTML site
